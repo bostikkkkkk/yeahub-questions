@@ -1,0 +1,15 @@
+.navigation {
+  display: flex;
+  justify-content: space-between;
+
+  margin: 2rem;
+
+  &__icon {
+    width: 3rem;
+    height: 3rem;
+  }
+  &__profile {
+    width: 3rem;
+    height: 3rem;
+  }
+}
